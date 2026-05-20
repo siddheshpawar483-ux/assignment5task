@@ -1,0 +1,548 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    width: 100%;
+    height:min-content(100%);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+main{
+    width: 100%;
+    min-height: 100vh;
+}
+nav{
+    height: 70px;
+    background-color: #ffffff9b;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 50px;
+}
+.nav-part1{
+    display: flex;
+    position: relative;
+    align-items: center;
+    align-content: center;
+    gap: 40px;
+}
+#logo{
+    height: 50px;
+    top: 0%;
+    
+}
+.navigation{
+    display: flex;
+    gap: 35px;
+}
+h4{
+
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+.nav-part2{
+    position: relative;
+   align-items: center;
+   align-content: center;
+   gap: 110px;
+   justify-content: space-around;
+}
+.sign-up{
+    padding: 10px 20px;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 30px;
+    border: 2px solid black;
+   cursor: pointer;
+}
+.log-in{
+    height: 40px;
+   padding: 10px 20px;
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+.heading{
+    height: 250px;
+    text-align: center;
+   background-color: #ffffff;
+    display:block;
+    box-sizing: border-box;
+    justify-content: center;
+    margin-top: 60px;
+    overflow: hidden;
+}
+.heading h1{
+    background-color: #ffffff;
+    padding: auto;
+    font-weight: 200;
+    color: #000000;
+    font-size: 9.4vh;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+.heading p{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 25px;
+    padding: auto;background-color: #fff;
+}
+.full-search{
+    justify-content:space-between;
+    align-items: center;
+    display: flex;
+    height: 60px;
+    width: 50%;
+    left: 50%;
+    position: relative;
+    /* padding: 0px 10px; */
+    margin-top: 25px;
+    transform: translateX(-50%);
+    background-color:#edececaf;
+    border-radius: 30px;
+}
+.full-search:hover{
+    background-color: #fff;
+}
+/* .searchbar{
+    height: 60px;
+    width: 50%;
+    left: 50px;
+    padding: 0px 10px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    background-color: #5b4646;
+} */
+.searchbar{
+    height: 100%;
+    width: 80%;
+}
+#sbar{
+    background-color: #F3F3F6;
+   padding-left: 10px;
+    height: 100%;
+    width: 100%;
+    border: none;
+   border-radius: 30px;
+   font-size: 16px;
+   font-weight: 400;
+   padding: 0px 20px;
+}
+#sbar:hover{
+    background-color: #ffffff;
+}
+
+.short{
+    background-color:transparent;
+}
+.short h1{
+    font-size: 18px;
+    font-weight: 600;
+}
+.search-icon{
+    background-color: #EC5E95;
+   justify-content: center;
+   height: 40px;
+   width: 40px;
+  margin: 8px;
+   display: flex;
+   border-radius: 30px;
+   align-items: center;
+   position: relative;
+}
+.ri-search-2-line{
+    color: #fff;
+  padding-left: 10px;
+   font-size: 20px;
+    width: 50px;
+   align-self: center;
+   display: flex;
+}
+.render-btn{
+    display: flex;
+    margin-top: 25px;
+    justify-content: center;
+    gap: 30px;
+}
+.render-btn h4{
+    color: RGB(161, 161, 170);
+    font-size: 16px;
+    font-weight: 400;
+}
+.btn{
+    padding: 7px 15px;
+    border-radius: 15px;
+    border: none;
+    background-color:#F3F3F6;
+    font-size: 14px;
+    font-weight: 400;
+}
+.btn:hover{
+    background-color: #fff;
+}
+
+.option-filter{
+    display: flex;
+    justify-content: space-between;
+    margin: 75px 60px;
+    background-color: #ffffff;
+
+}
+.nav2{
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    align-items: center;
+}
+.nav2 h4{
+    font-size: 16px;
+    font-weight: 600;
+} 
+
+.btn1{
+    background-color: #fff;
+    padding: 8px 15px;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 10px;
+    border:1px solid #00000062;
+}
+  .btn2{
+     padding: 8px 15px;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 18px;
+    border:none;
+    background-color:#F3F3F6;
+ }
+.btn3{
+    background-color: #fff;
+     padding: 8px 15px;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 18px;
+    border:1px solid #00000062;
+}
+
+
+.row1{
+    width: 100%;
+    height: 40%;
+    background-color: #ffffff;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    gap: 36px;
+    transform: translateY(-40px);
+}
+.card1
+{
+    width: 22%;
+    height: 270px; 
+    border-color: #e96bb5;
+    position: relative;
+   display: flex;
+    overflow: hidden;
+    object-fit: cover;
+    flex-direction:column; 
+}
+.card2
+{
+    width: 20%;
+    height: 270px; 
+    border-color: #e96bb5;
+    position: relative;
+   display: flex;
+    overflow: hidden;
+    object-fit: cover;
+    flex-direction:column; 
+}
+.card1 .overlay{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 90%;
+    justify-content: center;
+    align-items: end;
+    background:linear-gradient(to top, rgb(12, 12, 12), rgba(0, 0, 255, 0),  rgba(0, 0, 255, 0));
+    display: flex;
+    align-items: flex-end;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.overlay .over-content {
+  width: 100%;
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(255, 255, 255);
+ background-color: transparent;
+  /* Push down slightly so it can slide up later */
+  transform: translateY(15px);
+  transition: transform 0.3s ease;
+}
+
+/* Style adjustments for overlay typography & layout */
+.over-content h4 {
+  margin: 0;
+  font-size: 16px;
+  color: white;
+  background-color: transparent;
+}
+.over-stats i {
+    font-size: 16px;
+    
+    border-radius: 30px;
+    padding: 15px;
+    
+    background-color: #fff;
+  
+  color: rgb(0, 0, 0);
+}
+
+
+
+/* --- HOVER ACTIONS --- */
+
+/* Fade in the black overlay tint when hovering over the card */
+.card1:hover .overlay {
+  opacity: 1;
+}
+
+/* Slide up the content smoothly when hovering over the card */
+.card1:hover .over-content {
+  transform: translateY(-20px);
+}
+.img1{
+    width: 100%;
+    height: 90%;
+    border-radius: 15px;
+    position: relative;
+    align-items: end;
+    justify-content: center;
+    display: flex;
+    object-fit: cover;
+    overflow: hidden;
+}
+#img1{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+
+.img1 video{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;                                    
+    
+    
+}
+.bdiv{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff00;
+}
+.bl
+{
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+#bl{
+    border-radius: 20px;
+    height: 90%;
+}
+.bl h4{
+    padding: 0px 10px;
+}
+.bl h4 span{
+    background-color: rgb(161, 161, 170);
+    padding: 0px 5px;
+    color: #ffffff;
+}
+.row2{
+    width: 100%;
+    height: 40%;
+    background-color: #ffffff;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    gap: 36px;
+    margin-top: 20px;
+    transform: translateY(-40px);
+}
+.row3{
+    width: 100%;
+    height: 40%;
+    background-color: #ffffff;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    gap: 36px;
+    margin-top: 20px;
+    transform: translateY(-40px);
+}
+
+.ri-heart-3-fill{
+ color: #A1A1AA;
+ padding-right: 5px;
+}
+.ri-eye-fill{
+ color: #A1A1AA;
+}
+.br span{
+    color: #000000;
+}
+
+
+.overlay{
+    position:relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90%;
+   
+    display: flex;
+   
+    padding: 20px;
+    box-sizing: border-box;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+    z-index: 0;
+}
+.over-content{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+   
+    transform: translateY(15px);
+    transition:transform 0.3s ease;
+}
+.card1:hover .over-content{
+    opacity: 1;
+    background-color: transparent;
+}
+.card1 .title{
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+
+}
+.nav3 {
+    width: 100%;
+    display: flex;
+ justify-content:space-between;
+ align-items: center;
+ position: relative;
+ height: 50px;
+ background-color: #ffffff;
+}
+.btn4{
+   padding-left: 60px;
+}
+.btn4 button{
+   background-color: #000000;
+   color: #ffffff;
+  padding:10px 20px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+.up-ar{
+   padding-right: 20px;
+}
+.ri-arrow-up-line{
+   font-size: 25px;
+    color: #ffffff;
+    background-color:#A1A1AA;
+    height: 80px;
+    width: 80px;
+    padding: 10px;
+    border-radius: 30px;
+}
+ 
+.logos{ 
+    margin-top: 50px;
+    height: 100px;
+    width: 100%;
+   gap: 100px;
+   display: flex;
+  overflow: hidden;
+  
+
+}
+.inner{
+   
+    display: flex;
+   gap: 100px;
+   animation-name: identifier;
+   animation-duration: 12s;
+   animation-iteration-count: infinite;
+   animation-timing-function: linear;
+}
+#ani-logo{
+    height: 80px;
+    padding: 20px;
+   
+    
+}
+@keyframes identifier {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+
+
+
+.nav-bot{
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding-top:100px ;
+    justify-content: space-around;
+}
+
+.nav-bot #logob{
+    height: 80px;
+}
+
+.icon-cor
+{   font-size: 25px;
+}
+
+.nov-botb{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 50px;
+}
+.b1{
+    display: flex;
+    padding-right: 100px;
+    gap: 20px;
+    color:RGB(161, 161, 170) ;
+}
+.b2{
+    display: flex;
+    padding-left: 100px;
+    gap: 20px;
+    color:RGB(161, 161, 170) ;
+}
